@@ -1,10 +1,26 @@
 # RS 90s Beeper
 
-<a href="https://reality-sucks-rp-webstore.tebex.io/package/7738385"><img src="docs/screenshots/preview-1.webp" width="900" alt="RS 90s Beeper"></a>
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7738385"><img src="https://raw.githubusercontent.com/RealitySucksRP/rs-90sbeeper/main/docs/screenshots/preview-1.webp" alt="RS 90s Beeper cover preview" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RealitySucksRP/rs-90sbeeper/releases/latest/download/rs-90sbeeper.zip"><img src="https://img.shields.io/badge/DOWNLOAD-ZIP-238636?style=for-the-badge" alt="Download RS 90s Beeper ZIP from GitHub"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7738385"><img src="https://img.shields.io/badge/GET%20RS%2090S%20BEEPER-TEBEX-e86621?style=for-the-badge" alt="Get RS 90s Beeper on Tebex"></a>
+  <a href="https://youtu.be/GohA449FBdM"><img src="https://img.shields.io/badge/WATCH-VIDEO%20PREVIEW-a82424?style=for-the-badge" alt="Watch the RS 90s Beeper video preview"></a>
+</p>
+
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"><img src="https://img.shields.io/badge/FREE-SCRIPTS-238636?style=flat-square" alt="Browse free scripts"></a>
+  <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/RS-WEBSITE-202830?style=flat-square" alt="RealitySucksRP website"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/TEBEX-STORE-b55418?style=flat-square" alt="RealitySucksRP Tebex store"></a>
+  <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=flat-square" alt="Join the RealitySucksRP Discord"></a>
+  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
+  <a href="https://github.com/RealitySucksRP/rs-90sbeeper"><img src="https://img.shields.io/badge/VIEW-GITHUB-30363d?style=flat-square" alt="RS 90s Beeper GitHub repository"></a>
+</p>
 
 Bring 90s pager culture to your server. Send numeric or text pages to players, jobs, departments and gangs, then let the callback become the RP. Persistent inboxes, pager identities, batteries, signal and integration exports keep the network connected.
 
-[Download the original ZIP](https://github.com/RealitySucksRP/rs-90sbeeper/releases/latest/download/rs-90sbeeper.zip) | [Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7738385) | [Watch preview](https://youtu.be/GohA449FBdM?si=WSziL5N0f5f8qL8b) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
 **Install folder:** `rs-90sbeeper`. Download the original ZIP to retain the package folder layout. Source, configuration, licenses and included assets are provided below.
 
@@ -435,4 +451,3 @@ The pager number follows the physical item on inventory systems where stable ite
 - `rs-radio` = real-time voice/channel operations.
 - `rs-90sbeeper` = asynchronous paging/callback RP.
 - `rs-tablet` = advanced operations/apps/investigation.
-
