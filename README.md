@@ -1,7 +1,7 @@
 # RS 90s Beeper
 
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7738385"><img src="https://raw.githubusercontent.com/RealitySucksRP/rs-90sbeeper/main/docs/screenshots/preview-1.webp" alt="RS 90s Beeper cover preview" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7738385"><img src="docs/images/rs-release-cover.webp" alt="RS 90s Beeper cover preview" width="900"></a>
 </p>
 
 <p align="center">
